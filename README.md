@@ -1,6 +1,6 @@
 # Catatan Buku — Digital Editorial Library
 
-Aplikasi web untuk mengelola koleksi buku secara digital dengan antarmuka minimalis bergaya **Editorial Admin**. Dibangun menggunakan **React** dan **TypeScript** dengan dukungan pengelolaan *state*, validasi form, autentikasi, serta simulasi REST API menggunakan Mock Service Worker (MSW).
+Aplikasi web untuk mengelola koleksi buku secara digital. Dibangun menggunakan **React** dan **TypeScript** dengan dukungan pengelolaan *state*, validasi form, autentikasi, serta simulasi REST API menggunakan Mock Service Worker (MSW).
 
 
 
@@ -200,9 +200,3 @@ interface IResponseEntity<T> {
 ### 5. Book Detail
 ![Book Detail](docs/detail.png)
 
-
-## Development Notes
-
-- Aplikasi menggunakan MSW sebagai *mock backend*; data buku disimpan sementara di memori handler selama pengembangan.
-- Autentikasi belum terhubung ke backend *production*.
-- Dokumentasi fitur dan kontrak API mengikuti implementasi saat ini (`DELETE /books/:id` belum tersedia).
