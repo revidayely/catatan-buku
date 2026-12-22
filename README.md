@@ -183,8 +183,22 @@ interface IResponseEntity<T> {
 | `404` | Data tidak ditemukan |
 | `500` | Kesalahan server |
 
+## Runtime Verification Screenshots
 
-## Design Concept
+### 1. Login Page
+![Login Page](docs/login.png)
+
+### 2. Book Collection Dashboard
+![Book Collection Dashboard](docs/dashboard.png)
+
+### 3. Add Book Form
+![Add Book Form](docs/book-form.png)
+
+### 4. Inline Book Editing
+![Inline Book Editing](docs/edit.png)
+
+### 5. Book Detail
+![Book Detail](docs/detail.png)
 
 
 ## Development Notes
